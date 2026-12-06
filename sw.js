@@ -1,4 +1,4 @@
-// 푸드레그랩 PDF 아이패드판 0.11.19 — 인터넷이 되면 늘 새 판을 먼저 받고(네트워크 우선), 안 되면 받아 둔 판으로 연다
+// 푸드레그랩 PDF 아이패드판 0.11.20 — 인터넷이 되면 늘 새 판을 먼저 받고(네트워크 우선), 안 되면 받아 둔 판으로 연다
 const C = "frl-pdf-ipad";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(C).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting())); });
